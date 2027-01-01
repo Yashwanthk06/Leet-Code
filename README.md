@@ -229,4 +229,12 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Yashwanthk06/Leet-Code/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Yashwanthk06/Leet-Code/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Yashwanthk06/Leet-Code/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
