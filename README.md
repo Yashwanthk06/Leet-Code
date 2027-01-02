@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [3925-concatenate-array-with-reverse](https://github.com/Yashwanthk06/Leet-Code/tree/master/3925-concatenate-array-with-reverse) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Yashwanthk06/Leet-Code/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Yashwanthk06/Leet-Code/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3978-unique-middle-element](https://github.com/Yashwanthk06/Leet-Code/tree/master/3978-unique-middle-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Yashwanthk06/Leet-Code/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3978-unique-middle-element](https://github.com/Yashwanthk06/Leet-Code/tree/master/3978-unique-middle-element) |
 ## Stack
 |  |
 | ------- |
